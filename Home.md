@@ -4,7 +4,8 @@ Todo el conocimiento del laboratorio vive aquí. Antes de crear o renombrar una 
 
 ## 🧪 Research
 
-- [Microbiome Analysis](Microbiome-Analysis) — pipeline 16S rRNA reproducible de la comunidad microbiana sintética (SkinCom, Lekbua et al. 2024)
+- 💻 [Dry Lab](Dry-Lab) — código y pipelines de análisis
+- 🔬 [Wet Lab](Wet-Lab) — protocolos de laboratorio
 
 ## 📁 Resources
 

@@ -23,7 +23,7 @@ Reinicia el ordenador si te lo pide. Al reiniciar se abrirá una ventana de Ubun
 wsl
 ```
 
-y ya estás dentro de Ubuntu. (Tip: instala [[text](url)](https://code.visualstudio.com/download?_exp_download=fb315fc982)o **Windows Terminal** desde la Microsoft Store para una experiencia más cómoda, con pestañas.)
+y ya estás dentro de Ubuntu. (Tip: instala [[VScode](url)](https://code.visualstudio.com/download?_exp_download=fb315fc982)o **Windows Terminal** desde la Microsoft Store para una experiencia más cómoda, con pestañas.)
 
 ## 2. Instalar micromamba
 

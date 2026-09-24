@@ -1511,4 +1511,4 @@ sessionInfo()
 - `ANCOMBC` (release Bioconductor) — ver bug documentado en 14.3
 - `phyloseq`, `dada2`, `vegan`, `ampvis2`, `UpSetR`, `zCompositions`, `compositions`, `microbiome` — versión exacta pendiente de `sessionInfo()`
 
-**Datos de entrada:** 12 muestras (4 réplicas × 3 condiciones: pHD17, Dbap, PF), secu
+**Datos de entrada:** 12 muestras (4 réplicas × 3 condiciones: pHD17, Dbap, PF), secuenciación 16S V3–V4 (BMK, proyecto BMKO260810-AA254-01-01). Base de datos de referencia: 9 cepas de SkinCom (Lekbua et al. 2024).

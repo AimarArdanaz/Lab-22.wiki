@@ -3,7 +3,7 @@
 Pipeline de análisis 16S rRNA de la comunidad microbiana sintética (9 especies, basada en Lekbua et al. 2024, *Cell Rep Methods* 4:100832), comparando **pHD17**, **Dbap** y **PF** (4 réplicas por condición, 12 muestras, secuenciación 16S).
 
 📄 Documento completo y reproducible (entorno, base de datos de referencia, DADA2, taxonomía, filogenia, phyloseq, diversidad alfa/beta, composición, abundancia diferencial):
-👉 [`Microbiome_Analysis.md`](https://github.com/Lab-22/Lab-22/blob/main/Microbiome_Analysis.md)
+👉 [`Microbiome_Analysis.md`](https://github.com/AimarArdanaz/Lab-22/blob/main/Microbiome_Analysis.md)
 
 ## Resumen del flujo
 

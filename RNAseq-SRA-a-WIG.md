@@ -2,10 +2,10 @@
 
 Descarga automática de accessions SRA, alineamiento contra un genoma de referencia con Bowtie2 y generación de cobertura en formato WIG (separada por hebra) lista para cargar en JBrowse2.
 
-📄 Código: [`rnaseq_F1/`](https://github.com/Lab-22/Lab-22/tree/main/rnaseq_F1)
-- [`pipeline_paired_end.py`](https://github.com/Lab-22/Lab-22/blob/main/rnaseq_F1/pipeline_paired_end.py) — para runs paired-end (`_1`/`_2`)
-- [`pipeline_single_end.py`](https://github.com/Lab-22/Lab-22/blob/main/rnaseq_F1/pipeline_single_end.py) — para runs single-end
-- [`wig_utils.py`](https://github.com/Lab-22/Lab-22/blob/main/rnaseq_F1/wig_utils.py) — funciones compartidas de separación por hebra y BAM→WIG (lo importan los dos scripts anteriores; debe estar en la misma carpeta)
+📄 Código: [`rnaseq_F1/`](https://github.com/AimarArdanaz/Lab-22/tree/main/rnaseq_F1)
+- [`pipeline_paired_end.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/pipeline_paired_end.py) — para runs paired-end (`_1`/`_2`)
+- [`pipeline_single_end.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/pipeline_single_end.py) — para runs single-end
+- [`wig_utils.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/wig_utils.py) — funciones compartidas de separación por hebra y BAM→WIG (lo importan los dos scripts anteriores; debe estar en la misma carpeta)
 
 ## Qué hace cada paso
 

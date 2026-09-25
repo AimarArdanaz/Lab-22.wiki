@@ -11,11 +11,11 @@ Normas rápidas para mantener el wiki ordenado a medida que crece.
 
 El wiki es un repositorio git aparte del código, así que para enlazar algo del repo `Lab-22` usa la URL completa de GitHub:
 
-- Un archivo: `https://github.com/Lab-22/Lab-22/blob/main/ruta/archivo.md`
-- Una carpeta: `https://github.com/Lab-22/Lab-22/tree/main/ruta`
+- Un archivo: `https://github.com/AimarArdanaz/Lab-22/blob/main/ruta/archivo.md`
+- Una carpeta: `https://github.com/AimarArdanaz/Lab-22/tree/main/ruta`
 
 ## Añadir una página nueva
 
-1. Crea el `.md` en este repo del wiki (`git clone git@github.com:Lab-22/Lab-22.wiki.git`)
+1. Crea el `.md` en este repo del wiki (`git clone git@github.com:AimarArdanaz/Lab-22.wiki.git`)
 2. Enlázala desde [Home](Home) (o desde la página de categoría que corresponda) para que no quede huérfana
 3. Commit + push

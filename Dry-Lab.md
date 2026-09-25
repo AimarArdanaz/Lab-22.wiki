@@ -1,12 +1,12 @@
 # 💻 Dry Lab
 
-Código y pipelines de análisis del laboratorio. Cada proyecto/análisis tiene su propia página, con el `.md` de código completo viviendo en el [repo](Lab-22-repository) y esta página como resumen + enlace.
+Code and analysis pipelines for the lab. Each project/analysis has its own page, with the full code `.md` living in the [repo](Lab-22-repository) and this page as a summary + link.
 
-⚙️ Antes de correr nada: [Instalar entorno bioinfo](Instalar-entorno-bioinfo) (Windows/Mac/Linux).
+⚙️ Before running anything: [Install bioinfo environment](Install-bioinfo-environment) (Windows/Mac/Linux).
 
 ## Pipelines
 
-- [Microbiome Analysis](Microbiome-Analysis) — pipeline 16S rRNA de la comunidad microbiana sintética (SkinCom)
-- [RNA-seq: SRA a WIG](RNAseq-SRA-a-WIG) — descarga de SRAs, alineamiento con Bowtie2 y generación de WIG por hebra para JBrowse (paired-end y single-end)
+- [Microbiome Analysis](Microbiome-Analysis) — 16S rRNA pipeline for the synthetic microbial community (SkinCom)
+- [RNA-seq: SRA to WIG](RNAseq-SRA-to-WIG) — SRA download, alignment with Bowtie2, and stranded WIG generation for JBrowse (paired-end and single-end)
 
-*(Se irán añadiendo más a medida que suba código nuevo.)*
+*(More will be added as new code is uploaded.)*

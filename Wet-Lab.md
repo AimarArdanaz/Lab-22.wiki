@@ -1,5 +1,5 @@
 # 🔬 Wet Lab
 
-Protocolos de laboratorio.
+Lab protocols.
 
-*(Todavía no hay protocolos subidos — se irán añadiendo aquí, uno por página, y enlazándolos en esta lista.)*
+*(No protocols uploaded yet — they'll be added here, one per page, and linked in this list.)*

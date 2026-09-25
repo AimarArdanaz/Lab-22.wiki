@@ -1,14 +1,14 @@
 # 🧫 Lab-22 Notebook
 
-Todo el conocimiento del laboratorio vive aquí. Antes de crear o renombrar una página, revisa [Conventions](Conventions).
+All of the lab's knowledge lives here. Before creating or renaming a page, check [Conventions](Conventions).
 
 ## 🧪 Research
 
-- 💻 [Dry Lab](Dry-Lab) — código y pipelines de análisis
-- 🔬 [Wet Lab](Wet-Lab) — protocolos de laboratorio
+- 💻 [Dry Lab](Dry-Lab) — code and analysis pipelines
+- 🔬 [Wet Lab](Wet-Lab) — lab protocols
 
 ## 📁 Resources
 
-- [Instalar entorno bioinfo](Instalar-entorno-bioinfo) — cómo dejar la terminal lista (Windows/Mac/Linux) para correr el código de Dry Lab
-- [Lab-22 repository](Lab-22-repository) — qué hay en el repo de código y cómo está organizado
-- [Conventions](Conventions) — normas para añadir o renombrar páginas de este wiki
+- [Install bioinfo environment](Install-bioinfo-environment) — how to get your terminal ready (Windows/Mac/Linux) to run Dry Lab code
+- [Lab-22 repository](Lab-22-repository) — what's in the code repo and how it's organized
+- [Conventions](Conventions) — rules for adding or renaming pages on this wiki

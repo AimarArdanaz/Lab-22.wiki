@@ -1,21 +1,21 @@
 # Conventions
 
-Normas rápidas para mantener el wiki ordenado a medida que crece.
+Quick rules to keep the wiki tidy as it grows.
 
-## Nombrar páginas
+## Naming pages
 
-- Usa **guiones**, no espacios: el archivo `Microbiome-Analysis.md` se ve en la URL como `Microbiome-Analysis` y en los enlaces se escribe `[Texto a mostrar](Microbiome-Analysis)`.
-- Nombre de página = título del contenido, en formato título (`Wet-Lab`, no `wetlab` ni `WET_LAB`).
+- Use **hyphens**, not spaces: the file `Microbiome-Analysis.md` shows up in the URL as `Microbiome-Analysis`, and links are written as `[Display text](Microbiome-Analysis)`.
+- Page name = content title, in title case (`Wet-Lab`, not `wetlab` or `WET_LAB`).
 
-## Enlazar carpetas o archivos del repo de código
+## Linking folders or files from the code repo
 
-El wiki es un repositorio git aparte del código, así que para enlazar algo del repo `Lab-22` usa la URL completa de GitHub:
+The wiki is a separate git repository from the code, so to link something from the `Lab-22` repo use the full GitHub URL:
 
-- Un archivo: `https://github.com/AimarArdanaz/Lab-22/blob/main/ruta/archivo.md`
-- Una carpeta: `https://github.com/AimarArdanaz/Lab-22/tree/main/ruta`
+- A file: `https://github.com/AimarArdanaz/Lab-22/blob/main/path/file.md`
+- A folder: `https://github.com/AimarArdanaz/Lab-22/tree/main/path`
 
-## Añadir una página nueva
+## Adding a new page
 
-1. Crea el `.md` en este repo del wiki (`git clone git@github.com:AimarArdanaz/Lab-22.wiki.git`)
-2. Enlázala desde [Home](Home) (o desde la página de categoría que corresponda) para que no quede huérfana
+1. Create the `.md` in this wiki repo (`git clone git@github.com:AimarArdanaz/Lab-22.wiki.git`)
+2. Link it from [Home](Home) (or the relevant category page) so it doesn't end up orphaned
 3. Commit + push

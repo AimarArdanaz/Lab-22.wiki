@@ -1,6 +1,6 @@
 # Conjugation: *E. coli* S17-1 → *E. faecalis* — pMAD_Ent, erythromycin selection
 
-Bench protocol **v2.1** for transferring pMAD_Ent (and Δ*esp* derivatives) into clinical and intestinal *E. faecalis* strains that are refractory to electroporation. Revision of the protocol described in the TFG (section 3.5), re-targeted to an erythromycin marker and with recovery quantified.
+Bench protocol **v2.1** for transferring pMAD_coco_eri (and Δ*esp* derivatives) into clinical and intestinal *E. faecalis* strains that are refractory to electroporation. Revision of the protocol described in the TFG (section 3.5), re-targeted to an erythromycin marker and with recovery quantified.
 
 | | |
 |---|---|

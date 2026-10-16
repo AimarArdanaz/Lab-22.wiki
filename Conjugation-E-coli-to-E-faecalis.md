@@ -105,7 +105,7 @@ Not worth launching the conjugation without these two. The first tells you wheth
 2. Serial dilution of each recipient in PBS, from 10⁻¹ to 10⁻⁵.
 3. 5 µL spots of each dilution on each plate. Let dry.
 4. 28 °C, read at 24 h and 48 h. The MIC is the first concentration with no growth.
-5. For selection use **2–4× the MIC**, and check that a clone that **does** carry pMAD_Ent grows at that concentration. If it does not, lower it.
+5. For selection use **2–4× the MIC**, and check that a clone that **does** carry pMAD_coco_eri grows at that concentration. If it does not, lower it.
 
 <sub>Wild-type *E. faecalis* is not particularly macrolide-sensitive, so the margin between "does not select" and "also kills the transconjugant" can be narrow. Hence the check in step 5.</sub>
 
@@ -141,14 +141,14 @@ The crossover falls right in the middle of the plausible range for a manual deca
 
 | Culture | Medium | Conditions |
 |---|---|---|
-| **Donor**<br/><sub>*E. coli* S17-1 + pMAD_Ent</sub> | 5 mL LB + ampicillin 100 µg/mL | 37 °C, 200 rpm, ON |
-| ***oriT* control**<br/><sub>*E. coli* S17-1 + non-mobilizable plasmid (pMAD_Ent Δ*oriT*, or pUC19)</sub> | 5 mL LB + ampicillin 100 µg/mL | 37 °C, 200 rpm, ON |
+| **Donor**<br/><sub>*E. coli* S17-1 + pMAD_coco_eri</sub> | 5 mL LB + ampicillin 100 µg/mL | 37 °C, 200 rpm, ON |
+| ***oriT* control**<br/><sub>*E. coli* S17-1 + non-mobilizable plasmid (pMAD_coco_eri Δ*oriT*, or pUC19)</sub> | 5 mL LB + ampicillin 100 µg/mL | 37 °C, 200 rpm, ON |
 | **Recipient**<br/><sub>*E. faecalis* (strain to be modified)</sub> | 5 mL BHI + **2 % glycine** | 37 °C, static, ON |
 
 > [!CAUTION]
 > **Important correction to the negative control**
 >
-> The v1 control was S17-1 **without a plasmid**. That control does not work here for two reasons: without a plasmid it does not grow in ampicillin, so it **does not reproduce the carryover**, and therefore would never have flagged the problem in [2.B](#2b-simulated-wash-test-is-there-ampicillin-left-in-the-spot). Use instead a donor carrying a plasmid that is **ampicillin-resistant but not mobilizable** (pMAD_Ent Δ*oriT*, or simply pUC19). That way the control reproduces the antibiotic carryover *and* simultaneously confirms that what you see depends on *oriT*.
+> The v1 control was S17-1 **without a plasmid**. That control does not work here for two reasons: without a plasmid it does not grow in ampicillin, so it **does not reproduce the carryover**, and therefore would never have flagged the problem in [2.B](#2b-simulated-wash-test-is-there-ampicillin-left-in-the-spot). Use instead a donor carrying a plasmid that is **ampicillin-resistant but not mobilizable** (pMAD_coco_eri Δ*oriT*, or simply pUC19). That way the control reproduces the antibiotic carryover *and* simultaneously confirms that what you see depends on *oriT*.
 
 Overnight preconditioning of the recipient in glycine is a deliberate change: weakening the peptidoglycan matters **before** contact, not only during the *mating*. If the strain grows poorly at 2 %, titrate between 0.5 and 3 %.
 
@@ -182,7 +182,7 @@ Overnight preconditioning of the recipient in glycine is a deliberate change: we
 2. Centrifuge, aspirate, and resuspend the pellet in **30–50 µL BHI**. High local density is what makes filter *mating* work.
 3. Place a sterile 0.45 µm nitrocellulose filter on the **already dry** BHI-glycine 2 % plate, using sterile forceps.
 4. Spot the entire droplet onto the filter. Let it absorb without spreading.
-5. Incubate **18 h at 28 °C**. The temperature is not negotiable: pMAD_Ent's *repA* is thermosensitive.
+5. Incubate **18 h at 28 °C**. The temperature is not negotiable: pMAD_coco_eri's *repA* is thermosensitive.
 
 <sub>Variants worth screening in parallel (see the Plackett-Burman design): 6 h vs 18 h of *mating*, anaerobiosis or 5 % CO₂ vs aerobiosis, and 10 mM MgSO₄ in the plate. *E. faecalis* is a facultative anaerobe and conjugation into gut microbiota is routinely done under strict anaerobiosis.</sub>
 

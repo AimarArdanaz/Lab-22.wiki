@@ -1,5 +1,9 @@
 # 🔬 Wet Lab
 
-Lab protocols.
+Lab protocols. Each protocol has its own page, with the version number in the header so bench revisions stay traceable.
 
-*(No protocols uploaded yet — they'll be added here, one per page, and linked in this list.)*
+## Protocols
+
+- [Conjugation: *E. coli* S17-1 → *E. faecalis*](Conjugation-E-coli-to-E-faecalis) — pMAD_Ent transfer into clinical strains, erythromycin selection (v2.1)
+
+*(More will be added as new protocols are uploaded.)*

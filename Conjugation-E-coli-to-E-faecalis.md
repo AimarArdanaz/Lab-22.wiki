@@ -56,10 +56,10 @@ The five changes below target cumulative losses during *mating* and, above all, 
 | Solution | Concentration | Solvent | Storage |
 |---|---|---|---|
 | Ampicillin | 100 mg/mL | water, 0.22 µm filtered | −20 °C |
-| Erythromycin | 10 mg/mL | 96 % ethanol or methanol | −20 °C, protected from light |
+| Erythromycin | 20 mg/mL | 96 % ethanol or methanol | −20 °C, protected from light |
 | Kanamycin | 50 mg/mL | water, 0.22 µm filtered | −20 °C |
 | Aztreonam *(alternative)* | 10 mg/mL | water, 0.22 µm filtered | −20 °C |
-| X-gal | 20 mg/mL | DMF or DMSO | −20 °C, protected from light |
+| X-gal | 40 mg/mL | DMF or DMSO | −20 °C, protected from light |
 | Glycine | 20 % (w/v) | water, autoclave | room temperature |
 | MgSO₄ *(optional)* | 1 M | water, autoclave | room temperature |
 | Phosphate or MOPS buffer | 1 M, pH 7.5 | water, autoclave | room temperature |

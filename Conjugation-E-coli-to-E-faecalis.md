@@ -1,6 +1,6 @@
 # Conjugation: *E. coli* S17-1 → *E. faecalis* — pMAD_coco_eri, erythromycin selection
 
-Bench protocol **v2.1** for transferring pMAD_coco_eri (and Δ*esp* derivatives) into clinical and intestinal *E. faecalis* strains that are refractory to electroporation. Revision of the protocol described in the Aimar Ardanaz Ullate's TFG (section 3.5), re-targeted to an erythromycin marker and with recovery quantified.
+Bench protocol **v2.1** for transferring pMAD_coco_eri (and Δ*esp* derivatives) into clinical and intestinal *E. faecalis* strains that are refractory to electroporation. Revision of the protocol described in Aimar Ardanaz Ullate's TFG (section 3.5), re-targeted to an erythromycin marker and with recovery quantified.
 
 | | |
 |---|---|
@@ -296,4 +296,4 @@ Three hypotheses, ordered by how cheap they are to rule out. Worth respecting th
 8. Arnaud M, Chastanet A, Débarbouillé M. **New vector for efficient allelic replacement in naturally nontransformable, low-GC-content, gram-positive bacteria.** *Appl Environ Microbiol* 2004;70(11):6887-91. *(pMAD plasmid)*
 9. ATCC. **_Escherichia coli_ S17-1 datasheet (ATCC 47055).** Genotype RP4-2-*Tc*::Mu-*Km*::Tn7; kanamycin-sensitive strain, with verified resistance to streptomycin, spectinomycin and trimethoprim.
 10. Hollenbeck BL, Rice LB. **Intrinsic and acquired resistance mechanisms in *Enterococcus*.** *Virulence* 2012;3(5):421-33. [doi:10.4161/viru.21282](https://doi.org/10.4161/viru.21282)
-11. Ardanaz Ulate A. **Desarrollo de un método de conjugación y edición genética eficiente en cepas clínicas de *Enterococcus*.** TFG. — starting protocol, section 3.5.
+11. Ardanaz Ullate A. **Desarrollo de un método de conjugación y edición genética eficiente en cepas clínicas de *Enterococcus*.** TFG. — starting protocol, section 3.5.

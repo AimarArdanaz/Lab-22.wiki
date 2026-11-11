@@ -2,6 +2,12 @@
 
 All [Dry Lab](Dry-Lab) pipelines assume you're working in a **Unix** (bash) terminal with a **micromamba** environment called `bioinfo` that has the command-line tools installed (bowtie2, samtools, sra-tools...). This page explains how to get there from scratch, on both Windows and Mac/Linux.
 
+> **micromamba or conda? You only need one.**
+> This page uses **micromamba**; the [Bioinformatics from Scratch](Bioinformatics-from-Scratch) course uses **conda (Miniforge)** ([Module 0](Course-Module-0-Setup)). Both install the same packages from conda-forge and bioconda, and the commands are the same: just swap `micromamba` for `conda`.
+> - **Already did the course?** Skip step 2 and keep using conda. Add the pipeline tools to the `bioinfo` environment you already have: `conda install -n bioinfo -c conda-forge -c bioconda sra-tools bowtie2 samtools barrnap seqkit entrez-direct ncbi-datasets-cli unzip`, then `conda activate bioinfo`.
+> - **Starting from zero, only for the Dry Lab pipelines?** Follow this page as written.
+> - **Avoid installing both.** Each one would create its own, different `bioinfo` environment, and it becomes unclear which one is active.
+
 ## Why Windows needs an extra step
 
 Almost all bioinformatics software (bowtie2, samtools, sra-tools, barrnap, seqkit...) is written for Linux/Unix and installed via **conda/bioconda**, which doesn't exist natively on Windows.

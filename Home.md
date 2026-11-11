@@ -7,6 +7,10 @@ All of the lab's knowledge lives here. Before creating or renaming a page, check
 - 💻 [Dry Lab](Dry-Lab) — code and analysis pipelines
 - 🔬 [Wet Lab](Wet-Lab) — lab protocols
 
+## 🎓 Training
+
+- 📘 [Bioinformatics from Scratch](Bioinformatics-from-Scratch) — hands-on course for life scientists who have never programmed: from the Terminal to `bap`/`esp` prevalence (bash, conda, BLAST, R, Python, Git)
+
 ## 📁 Resources
 
 - [Install bioinfo environment](Install-bioinfo-environment) — how to get your terminal ready (Windows/Mac/Linux) to run Dry Lab code

@@ -9,6 +9,9 @@ Lab code repository: 👉 [github.com/AimarArdanaz/Lab-22](https://github.com/Ai
 
 ## Current structure
 
+- [`README.md`](https://github.com/AimarArdanaz/Lab-22/blob/main/README.md) — overview of the repo
 - [`Microbiome_Analysis.md`](https://github.com/AimarArdanaz/Lab-22/blob/main/Microbiome_Analysis.md) — full reproducible pipeline, documented on the [Microbiome Analysis](Microbiome-Analysis) page
+- [`rnaseq_F1/`](https://github.com/AimarArdanaz/Lab-22/tree/main/rnaseq_F1) — RNA-seq pipeline, documented on the [RNA-seq: SRA to WIG](RNAseq-SRA-to-WIG) page
+- [`bioinfo-course/`](https://github.com/AimarArdanaz/Lab-22/tree/main/bioinfo-course) — introductory course, readable on the wiki at [Bioinformatics from Scratch](Bioinformatics-from-Scratch)
 
 *(This list will grow as more folders/projects are added to the repo.)*

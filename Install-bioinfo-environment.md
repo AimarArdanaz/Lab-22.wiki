@@ -4,6 +4,16 @@ All [Dry Lab](Dry-Lab) pipelines assume you're working in a **Unix** (bash) term
 
 > **micromamba or conda? You only need one.**
 > This page uses **micromamba**; the [Bioinformatics from Scratch](Bioinformatics-from-Scratch) course uses **conda (Miniforge)** ([Module 0](Course-Module-0-Setup)). Both install the same packages from conda-forge and bioconda, and the commands are the same: just swap `micromamba` for `conda`.
+>
+> | | conda (Miniforge) | micromamba |
+> |---|---|---|
+> | What it is | Full installer: conda itself (written in Python) + a `base` environment with Python | A single small program (C++), no `base` environment and no Python needed |
+> | Size and speed | Larger install; fast enough today (recent conda uses the mamba solver) | Very light and fast to install; good for servers, clusters and containers |
+> | Packages | conda-forge + bioconda | The same packages, same channels |
+> | Commands | `conda create / install / activate` | Same syntax: `micromamba create / install / activate` |
+> | Where environments live | `~/miniforge3/envs/` | `~/micromamba/envs/` (by default) |
+> | Best for | Learning: most tutorials and Stack Overflow answers use `conda` | Quick setups on a new machine or a remote server |
+>
 > - **Already did the course?** Skip step 2 and keep using conda. Add the pipeline tools to the `bioinfo` environment you already have: `conda install -n bioinfo -c conda-forge -c bioconda sra-tools bowtie2 samtools barrnap seqkit entrez-direct ncbi-datasets-cli unzip`, then `conda activate bioinfo`.
 > - **Starting from zero, only for the Dry Lab pipelines?** Follow this page as written.
 > - **Avoid installing both.** Each one would create its own, different `bioinfo` environment, and it becomes unclear which one is active.

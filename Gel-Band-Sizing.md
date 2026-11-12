@@ -1,6 +1,6 @@
 # Gel Band Sizing (`measure_gel.py`)
 
-Measures the bands of an agarose gel from its photo and estimates their size in bp from the ladder. Above all, it **tells you whether the measurement can be trusted**.
+Measures the bands of an agarose gel from its photo estimates their size in bp from the ladder, and can draw an annotated figure ready for a presentation. Above all, it **tells you whether the measurement can be trusted**.
 
 📄 Code: [`gel_analysis/measure_gel.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/gel_analysis/measure_gel.py)
 
@@ -85,13 +85,26 @@ Two warnings worth reading when they appear:
 - **Negative photos** (dark bands on a light background): detected and inverted automatically. Force it with `--invert yes` / `--invert no`.
 - **Two gels in the same photo**, with two rows of wells: analyse **one row at a time**, the one it picks by itself and the other one by passing its `--wells-y`.
 
-### Preparing a figure
+### The annotated figure, ready to present
 
 ```bash
-python measure_gel.py gel.jpg --enhance gel_figure.png --crop 155 400 395 672 --scale 3.2
+python measure_gel.py gel.jpg --y-range 250 560 --markers 1 --figure gel_annotated.png
 ```
 
-Returns the crop with stretched contrast, which makes weak bands visible. Arrows and labels are added separately.
+It comes out with stretched contrast (which makes weak bands visible), the number of each lane, an `M` under the marker lanes, the size scale on the left with the three reference bands highlighted in blue, and the estimated size next to each band.
+
+It only labels what is **inside the range covered by the marker**: outside it the estimate is an extrapolation and printing a number would give it a precision it does not have.
+
+Options to finish it off:
+
+| Option | What for |
+|---|---|
+| `--figure-lanes 1 2 3 4` | Draw only those lanes, instead of every lane with bands |
+| `--number-from 1` | Renumber the lanes in the figure. Needed when the script detects comb teeth you did not load and its numbering does not match yours |
+| `--arrow "3,332,BacA + GFP"` | Labelled arrow to a band: lane, approximate height and text. The height snaps to the nearest detected band, and the measured size is written underneath. Repeatable |
+| `--title "..."` | Figure caption |
+
+`--enhance output.png` still exists and gives only the enhanced crop, without annotations.
 
 ## 4. What it does **not** do
 
@@ -100,18 +113,36 @@ Returns the crop with stretched contrast, which makes weak bands visible. Arrows
 - **It does not quantify DNA.** The "height" column is peak brightness; it is useful for comparing bands within the same photo, not for calculating concentrations.
 - **It does not correct overloaded bands.** A heavily loaded band widens and smears, and its centre shifts: the estimated size comes out too small.
 
-## 5. Worked example
+## 5. Worked examples
 
-Digestion to release the BacA + GFP cassette (gel of 26-11-12), GeneRuler 1 kb Plus in lanes 2 and 5, underexposed gel:
+### Gel of 26-11-12: digestion to release the BacA + GFP cassette
+
+GeneRuler 1 kb Plus in two lanes. Both calibrations anchor the three reference bands by brightness; joint fit **R² = 0.998**. The result is stable: changing the detection threshold between 2.2 and 6 moves the sizes by less than 1 %.
 
 ```bash
-python measure_gel.py 26-11-12.jpg --y-range 215 420 --min-height 2.2 --markers 2 5
+python measure_gel.py 26-11-12.jpg \
+  --y-range 215 420 --min-height 2.2 --markers 2 5 \
+  --figure-lanes 2 3 4 5 --number-from 1 \
+  --arrow "4,332,BacA + GFP" \
+  --arrow "4,282,Larger fragment (unassigned)" \
+  --figure 26-11-12_annotated.png
 ```
 
-Both marker lanes anchor the three reference bands by brightness (R² 0.998 each), joint fit **R² = 0.998**. The `--y-range` leaves out the dye front and `--min-height 2.2` brings out the weak marker bands.
+`--y-range` leaves out the dye front and `--min-height 2.2` brings out the weak marker bands, because this gel is underexposed. `--number-from 1` is needed because the script detects one comb tooth before the first marker that was not loaded: without it, the digestion would be numbered lane 4 instead of 3. Note that `--markers` and `--arrow` always use the **script's** numbering; `--number-from` only changes the labels drawn on the figure.
 
-| Lane | Estimated size | Interpretation |
+| Lane (figure / script) | Estimated size | Interpretation |
 |---|---|---|
-| 4, lower band | ≈1080 bp | BacA + GFP cassette (1134 bp by design) |
-| 4, upper band | ≈3170 bp | Unassigned |
-| 3, single band | ≈7800 bp (overloaded, smeared, so likely underestimated) | Consistent with linearised universal pMAD (10 590 bp) |
+| 3 / 4, lower band | **≈1.08 kb** | **BacA + GFP** cassette (1134 bp by design) |
+| 3 / 4, upper band | ≈3.17 kb | Unassigned |
+| 2 / 3, single band | ≈7.8 kb (overloaded and smeared: its centre shifts, so the size reads short) | Consistent with linearised universal pMAD (10 590 bp) |
+
+### Gel of 26-10-28: four PCR products
+
+Marker in lanes 6 and 12 (script numbering). Both calibrations anchor 3/3 reference bands; joint fit **R² = 0.998**. The four amplicons come out at **987, 987, 1005 and 1023 bp**: the same band four times, which is exactly what you want to see.
+
+```bash
+python measure_gel.py 26-10-28.jpg \
+  --y-range 190 520 --markers 6 12 \
+  --figure-lanes 1 2 3 4 5 6 \
+  --figure 26-10-28_annotated.png
+```

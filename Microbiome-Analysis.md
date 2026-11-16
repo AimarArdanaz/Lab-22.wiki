@@ -5,6 +5,8 @@
 📄 Full, reproducible document (environment, reference database, DADA2, taxonomy, phylogeny, phyloseq, alpha/beta diversity, composition, differential abundance):
 👉 [`Microbiome_Analysis.md`](https://github.com/AimarArdanaz/Lab-22/blob/main/Microbiome_Analysis.md)
 
+🧫 Bench side: how the community is built and sampled → [Skin Microbial Community (SkinCom)](Skin-Microbial-Community).
+
 ## Pipeline summary
 
 1. Environment and dependencies (conda/mamba)

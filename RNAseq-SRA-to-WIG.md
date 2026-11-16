@@ -6,6 +6,7 @@ Automatic download of SRA accessions, alignment against a reference genome with 
 - [`pipeline_paired_end.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/pipeline_paired_end.py) — for paired-end runs (`_1`/`_2`)
 - [`pipeline_single_end.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/pipeline_single_end.py) — for single-end runs
 - [`wig_utils.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/wig_utils.py) — shared functions for strand splitting and BAM→WIG (imported by the two scripts above; must be in the same folder)
+- [`normalize_cpm.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/normalize_cpm.py) — rescales WIG files that already exist to CPM and writes BigWig tracks, see [CPM normalization](#cpm-normalization-comparing-samples-by-eye)
 
 ## What each step does
 
@@ -43,6 +44,38 @@ All available in the `bioinfo` environment (micromamba).
 python pipeline_paired_end.py srr_list.txt
 python pipeline_single_end.py srr_list.txt
 ```
+
+## CPM normalization: comparing samples by eye
+
+The WIG files the pipelines write are **raw coverage**: how many reads cover each base. That number depends on how deeply the sample was sequenced. In this dataset the depth goes from **1.3 to 49 million mapped reads — a 38× difference**, so a track twice as tall as another one may be so only because it was sequenced twice as deeply.
+
+Two ways to fix it:
+
+- **Before generating the tracks:** set `NORMALIZE_CPM = True` in the pipeline header.
+- **After the fact**, without realigning anything: [`normalize_cpm.py`](https://github.com/AimarArdanaz/Lab-22/blob/main/rnaseq_F1/normalize_cpm.py). This is the useful one when the WIG files already exist, as realigning 44 samples to change a scale factor is hours of work for nothing.
+
+```bash
+python3 normalize_cpm.py                             # every sample
+python3 normalize_cpm.py SRR13200548 SRR32481956     # only those
+```
+
+It walks the `biofilm/` and `no_biofilm/` folders, and for each `SRR*` run:
+
+1. Counts mapped reads with `samtools idxstats` (reads the `.bai` index, so it is instant).
+2. Computes the factor **1e6 / mapped reads**, on the whole BAM, **both strands together** — the same thing `compute_scale_factor()` in `wig_utils.py` does, so the + and − strands of one sample stay on the same scale.
+3. Multiplies every value in the WIG by that factor and converts the result to BigWig with `wigToBigWig`.
+
+Output: `bw_cpm/<SRR>_plus_cpm.bw` and `bw_cpm/<SRR>_minus_cpm.bw`. **Nothing that already exists is modified** — the original WIG files stay as they are.
+
+Extra requirement: `wigToBigWig` (`conda install -c bioconda ucsc-wigtobigwig`).
+
+### What CPM does not fix
+
+Worth keeping in mind before reading anything into the tracks:
+
+- **Mappability bias between batches.** Some runs align at 95–98 % against F1 and others at 82–91 %. CPM does not correct that.
+- **Library composition.** If a sample is dominated by rRNA, the CPM of every other gene drops even though its real expression did not change.
+- **CPM is for looking at comparable profiles, not for calling differential expression.** For that: count per gene and normalize with DESeq2.
 
 ## Why split by strand
 
